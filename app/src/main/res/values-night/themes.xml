@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.EV3Pult" parent="android:Theme.Material.NoActionBar" />
+</resources>
